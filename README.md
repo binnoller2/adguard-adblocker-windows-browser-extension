@@ -1,0 +1,1 @@
+# adguard-adblocker-windows-browser-extension
